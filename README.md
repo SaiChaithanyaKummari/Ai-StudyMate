@@ -26,7 +26,6 @@ notes and Ollama to create a final answer.
 | `data/study_notes.txt` | The study information used as the knowledge base. |
 | `requirements.txt` | Python packages required by the project. |
 | `tests/test_studymate.py` | Automated tests for retrieval and answers. |
-| `CODE_GUIDE.md` | Detailed, line-by-line explanation of every Python file. |
 
 ## Step-by-Step Setup
 
