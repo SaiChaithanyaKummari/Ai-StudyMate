@@ -1,0 +1,5 @@
+gradio>=4.44,<6
+ollama>=0.4
+sentence-transformers>=3.0
+torch
+smolagents

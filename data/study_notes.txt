@@ -1,0 +1,9 @@
+Python is a programming language widely used in AI and machine learning.
+
+Machine learning is a field of AI that enables computers to learn patterns from data.
+
+Supervised learning uses labeled examples to train a model.
+
+Unsupervised learning finds patterns in data without labeled answers.
+
+RAG stands for Retrieval-Augmented Generation. It retrieves relevant information from a knowledge source before generating an answer.
